@@ -1,0 +1,16 @@
+features,model,pr_auc,pr_auc_std,brier
+main (no PageValues),majority,0.1564,0.0001,0.1319
+main (no PageValues),logreg L2,0.3475,0.025,0.1175
+main (no PageValues),logreg L1,0.3503,0.0256,0.1173
+main (no PageValues),logreg weighted,0.3413,0.0275,0.2063
+main (no PageValues),logreg SMOTE,0.3343,0.0321,0.2029
+no PageValues/Bounce/Exit,majority,0.1564,0.0001,0.1319
+no PageValues/Bounce/Exit,logreg L2,0.3288,0.019,0.1198
+no PageValues/Bounce/Exit,logreg L1,0.3289,0.0177,0.1197
+no PageValues/Bounce/Exit,logreg weighted,0.3257,0.0183,0.2107
+no PageValues/Bounce/Exit,logreg SMOTE,0.3171,0.024,0.2077
+with PageValues,majority,0.1564,0.0001,0.1319
+with PageValues,logreg L2,0.6879,0.0317,0.0766
+with PageValues,logreg L1,0.6888,0.0315,0.0765
+with PageValues,logreg weighted,0.6703,0.0304,0.1092
+with PageValues,logreg SMOTE,0.6687,0.0266,0.1079

@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "python": "3.12.10",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "imbalanced-learn": "0.14.2",
+    "matplotlib": "3.11.2",
+    "xgboost": "3.5.0"
+  },
+  "dataset_sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "train_sessions": 7323,
+  "calibration_sessions": 2441,
+  "test_sessions": 2441,
+  "test_purchases": 382,
+  "test_purchase_rate": 0.15649324047521507,
+  "primary": "Weighted RF - isotonic"
+}
